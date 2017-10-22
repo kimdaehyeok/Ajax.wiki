@@ -8,4 +8,8 @@
    * 동기식 : 어떤 루틴을 완전히 끝내고 제어를 반납한다.
    * 비동기식 : 동작이 안 끝났어도 일단 제어권을 반납한 후 프로그램이 수행을 계속한다.
 
-3. 
+3. Ajax 동작 과정
+   * 1. XMLHttpRequest 객체를 만든다.
+   * 2. XMLHttpRequest.onreadystatechange를 통해 서버로부터 온 응답을 처리하기 위한 콜백 함수를 만든다.
+   * 3. open() 메소드를 통해 HTTP Method(GET, POST 등), URL, 비동기식 수행여부를 결정한다. (open 메소드는 request type을 명시)
+   * 4. send(), send(parameter)를 통해 서버에 request를 전달한다.
